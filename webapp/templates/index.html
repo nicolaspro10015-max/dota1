@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>DotA Insight Pro — Dashboard</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header><h1>DotA Insight Pro — Live Dashboard</h1></header>
+  <main>
+    <section id="search">
+      <h2>Search</h2>
+      <input id="searchBox" placeholder="team id or player id">
+      <button id="searchBtn">Search</button>
+      <pre id="searchOut"></pre>
+    </section>
+
+    <section id="draft">
+      <h2>Draft quick test</h2>
+      Radiant heroes (csv): <input id="radInput" value="1,14,99,126,53"><br>
+      Dire heroes (csv): <input id="dirInput" value="7,12,65,84,5"><br>
+      <button id="draftBtn">Compute Draft Score</button>
+      <pre id="draftOut"></pre>
+    </section>
+
+    <section id="live">
+      <h2>Live analysis</h2>
+      Team R id: <input id="teamR" value="2163">
+      Team D id: <input id="teamD" value="15"><br>
+      Networth diff (rad - dire): <input id="net" value="3500"><br>
+      MC iterations (opt): <input id="mc" value="5000"><br>
+      <button id="liveBtn">Analyze</button>
+      <pre id="liveOut"></pre>
+    </section>
+
+    <section id="charts">
+      <h2>Top teams (sample)</h2>
+      <canvas id="topTeamsChart" width="800" height="200"></canvas>
+    </section>
+  </main>
+<script src="/static/js/dashboard.js"></script>
+</body>
+</html>
